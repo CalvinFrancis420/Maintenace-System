@@ -1,0 +1,18 @@
+Selective licensing notice
+==========================
+
+The Apache License 2.0 applies only to files under `examples/` that carry the
+SPDX identifier `Apache-2.0`. The complete license text is in
+`LICENSES/Apache-2.0.txt`.
+
+No license is granted by this notice to any other source, documentation,
+branding, product, executable, or asset in this repository. All rights in
+those materials are reserved by their respective rights holders, subject to
+any rights that cannot be excluded by law. The Apache license does not grant
+trademark rights.
+
+The owner and contributor-rights policy is described in
+`docs/intellectual-property.md` and `CONTRIBUTING.md`. Those policies are
+drafts pending legal review; no third-party contribution should be accepted
+until the contribution agreement is reviewed and approved.
+

@@ -1,0 +1,11 @@
+[project]
+name = "maintenance-system-portfolio-examples"
+version = "0.1.0"
+description = "Independent Python and Tkinter portfolio examples"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
