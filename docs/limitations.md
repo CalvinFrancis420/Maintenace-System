@@ -1,18 +1,9 @@
-# Limitations
+# Current scope and limitations
 
-- The examples are a small portfolio gallery, not the complete Maintenance
-  System application.
-- The GUI is a local demonstration with synthetic rows and no persistence.
-- The SQLite schema is a generic work-order example, not the source product's
-  schema.
-- There is no synchronization, authentication, authorization, encryption,
-  account management, installer, or production support service.
-- The source application's LAN sync is incomplete and its transport lacks
-  authentication and TLS; it is excluded from this repository.
-- GUI rendering has not been automated in headless CI; manual desktop
-  inspection is still needed.
-- The Windows installer has not been tested in a clean environment and is not
-  distributed here.
-- Ownership and redistribution rights for the full commercial source and
-  binary remain subject to the reviews listed in the audit.
+- The Python examples are focused demonstrations, not the complete application source code.
+- The desktop product stores data locally in SQLite. Plan and test backups for important records.
+- The optional LAN sync prototype is incomplete and does not provide authentication or encrypted transport. It is not recommended for production multi-user data sharing.
+- The examples use synthetic data and do not connect to a live service.
+- The Windows installer is not included in this repository yet.
+- The GUI examples need a desktop environment with Tkinter/Tcl-Tk; they are not run by the headless CI workflow.
 

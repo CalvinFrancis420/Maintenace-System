@@ -1,32 +1,26 @@
-# FAQ
+# Frequently asked questions
 
-## Is this the complete commercial application?
+## Where can I download the Windows application?
 
-No. It is an independent portfolio repository with selected, synthetic
-examples. The proprietary application source and installer are not included.
+The installer download will appear on the project page when it is ready to share. This version of the repository contains developer examples, not the installer.
 
-## Can I use the examples in another project?
+## Does the application require Python?
 
-Files under `examples/` marked `Apache-2.0` may be used under the terms in
-`LICENSES/Apache-2.0.txt`. Other files are not covered by that grant.
+The Windows installer is intended to run as a packaged desktop application. Python 3.10 or newer is required to run the standalone examples from source.
 
-## Does the demo connect to a server or store operational data?
+## Where is the application data stored?
 
-No. The UI uses in-memory sample rows. The SQLite example uses fictional data
-and a temporary database by default.
+The desktop application uses a local SQLite database. Keep regular backups and follow your organization's data-handling requirements.
 
-## Is network sync available?
+## Can multiple users synchronize data over a network?
 
-No. The source sync implementation was incomplete and unauthenticated. It is
-not part of this portfolio.
+The optional LAN sync prototype is experimental and incomplete. It lacks authentication and encrypted transport and is not suitable for production data sharing.
 
-## Can I contribute?
+## Can I reuse the example code?
 
-Contributions are welcome in principle. The contribution agreement draft
-requires legal review before external contributions can be accepted or merged.
+Files under `examples/` marked `Apache-2.0` may be reused under the terms of that license. The complete product and other repository files are not covered by that grant. See [Licensing](licensing.md).
 
-## Is the EXE available for download?
+## How can I contribute?
 
-No. Redistribution rights, bundled components, and clean-machine testing have
-not been completed, and no binary is included here.
+Open an issue or pull request and follow the guidance in [CONTRIBUTING.md](../CONTRIBUTING.md). Accepted code contributions require a signed rights assignment to the project owner.
 

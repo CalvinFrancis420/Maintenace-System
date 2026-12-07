@@ -1,26 +1,36 @@
-# Development
+# Developer guide
 
-## Layout
+## Requirements
 
-- `examples/form_validation.py`: pure validation helpers.
-- `examples/tkinter_demo.py`: runnable Tkinter form and Treeview gallery.
-- `examples/sqlite_demo.py`: generic SQLite table and query example.
-- `tests/`: standard-library unit tests.
-- `audit/`: read-only source assessment and inclusion decisions.
+- Python 3.10 or newer.
+- Tkinter/Tcl-Tk for the graphical example.
+- No third-party Python packages are required for the examples.
 
-## Checks
+## Run the examples
+
+From the repository root:
+
+```powershell
+python -m examples.tkinter_demo
+python -m examples.sqlite_demo
+```
+
+The SQLite example uses a temporary database and fictional records by default. Pass `--database path\to\example.db` if you want to keep a local copy for experimentation.
+
+## Run the checks
 
 ```powershell
 python -m compileall -q examples tests
 python -m unittest discover -s tests -v
 ```
 
-The test suite exercises pure validation and SQLite behavior. GUI creation is
-not automated in headless CI; launch the Tkinter example manually on a desktop
-with Tcl/Tk installed.
+The automated tests cover reusable form validation and the sample database operations. The Tkinter window should be opened manually on a desktop with Tcl/Tk available; GUI display is not exercised in headless CI.
 
-## Dependencies
+## Project layout
 
-The examples use the Python standard library only. The root source project's
-Pillow and PyInstaller requirements are not carried into this repository.
+- `examples/form_validation.py` — small reusable validation helpers.
+- `examples/tkinter_demo.py` — form, message-box, and Treeview patterns.
+- `examples/sqlite_demo.py` — generic SQLite table and query example.
+- `tests/` — standard-library tests.
+- `docs/` — product and development guides.
 

@@ -7,6 +7,6 @@
   brand, or other repository files.
 - Check each file's SPDX identifier and notices before redistributing it.
 
-The scope and contribution policy are drafts for legal review. See
+The product and contribution terms are described in
 [`../docs/licensing.md`](../docs/licensing.md).
 

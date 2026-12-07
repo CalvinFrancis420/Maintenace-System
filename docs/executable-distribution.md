@@ -1,16 +1,8 @@
-# Executable distribution status
+# Windows installer
 
-No executable is included or authorized for distribution in this portfolio.
+The Windows installer is distributed separately from the Python examples. The download and release details will appear here when a build is ready to share.
 
-The inspected source repository contains a 24,424,706-byte installer named
-`MaintenanceSystemInstaller.exe`. The source PyInstaller spec builds an
-application directory using `COLLECT`; a separate IExpress script packages
-installer scripts and files from that build directory. The available installer
-script requests administrator privileges and copies files to Program Files.
+The installer is intended to provide the application without requiring users to install Python separately. Always download the installer from a project release supplied by the owner, and check the release notes for the supported Windows version and any build-specific instructions.
 
-The installer was not run or rebuilt for this project. A clean Windows test,
-code-signing review, bundled third-party software inventory, checksum
-procedure, redistribution-rights review, and owner release approval remain
-open. The standalone product source is not in this repository, so its EXE
-cannot be built from this repository.
+This version of the repository does not include the installer. The source examples do not build the complete desktop application.
 

@@ -1,34 +1,25 @@
 # Contributing
 
-Thanks for your interest. This repository's examples are intended to be small,
-independent Python/Tkinter demonstrations using synthetic data.
+Thanks for your interest in Maintenance System. Questions, bug reports, and improvements to the public examples are welcome.
 
-## Before submitting
+## Before opening a pull request
 
-1. Open an issue describing the change.
-2. Do not submit customer data, credentials, copied proprietary product code,
-   or assets whose rights are unclear.
-3. Keep example modules runnable without access to the private product.
-4. Run `python -m unittest discover -s tests` and
-   `python -m compileall -q examples tests`.
-5. Include a short description of any third-party code or assets.
+- Open an issue first for larger changes so the scope can be discussed.
+- Keep examples independent and runnable with Python's standard library.
+- Use synthetic data. Do not include customer records, credentials, or other private information.
+- Do not submit copied product code or third-party material unless you have permission to contribute it and identify its license.
+- Run the checks below and describe what changed.
 
-## Contribution terms
+```powershell
+python -m compileall -q examples tests
+python -m unittest discover -s tests -v
+```
 
-The project owner intends to retain ownership of accepted contributions and
-to distribute approved contributions under the license selected for the
-relevant files. Before an external contribution is accepted, the contributor
-must sign the project's Contributor License Agreement (CLA), which is
-currently a draft in [`docs/contributor-license-agreement-draft.md`](docs/contributor-license-agreement-draft.md).
+## Contribution ownership
 
-Until that draft has been reviewed by qualified counsel and formally adopted,
-maintainers must not merge external contributions. A pull request alone does
-not transfer ownership or grant rights beyond applicable law.
+Accepted contributions become the property of the project owner under a separate signed rights-assignment agreement. Contact the owner through the project's GitHub profile to obtain and sign the agreement before a contribution is merged. Submitting a pull request does not by itself transfer ownership.
 
-## Scope
+## License scope
 
-The Apache 2.0 license applies only to appropriately marked files under
-`examples/`. It does not grant rights to the proprietary product, brand,
-executable, or other repository material. See [`LICENSE`](LICENSE) and
-[`docs/licensing.md`](docs/licensing.md).
+The Apache 2.0 license applies only to marked files under `examples/`. It does not cover the complete Maintenance System application, executable, or brand. See [the licensing guide](docs/licensing.md).
 

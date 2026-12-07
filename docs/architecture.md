@@ -1,48 +1,22 @@
-# Architecture assessment
+# Architecture
 
-## Source application: verified high-level flow
-
-The inspected source is a Python/Tkinter desktop application. Its entry point
-constructs `MainApplication`, initializes settings and a SQLite database,
-sets up the main window, and adds calendar and job-card tabs. The client/site
-page is opened in a separate top-level window. UI classes call methods on a
-shared database object. Optional synchronization is started from the
-application setup. CSV exports are provided by a utility module.
+The desktop application uses a straightforward Python structure: an application entry point initializes the user interface and local database, Tkinter pages provide maintenance workflows, and helper modules handle CSV exports and application paths.
 
 ```mermaid
 flowchart TD
-    A[app/main.py] --> B[MainApplication]
-    B --> C[MainWindow and Tkinter pages]
-    B --> D[SQLite Database class]
-    C --> D
-    C --> E[CSV export utility]
-    B -. optional LAN sync .-> F[SyncManager / SyncClient]
-    F <--> G[SyncServer over TCP and JSON]
+    A[Application startup] --> B[Tkinter desktop window]
+    B --> C[Maintenance calendar]
+    B --> D[Client and site management]
+    B --> E[Job cards]
+    C --> F[SQLite database]
+    D --> F
+    E --> F
+    E --> G[CSV exports]
 ```
 
-This diagram describes observed module relationships, not a security-approved
-or production-ready architecture. UI and persistence are coupled through the
-shared database object; a formal MVC, MVP, or MVVM separation was not found.
+The standalone examples in this repository show a small version of these patterns without importing the complete application. The Tkinter example combines a validated form and table view. The SQLite example creates and queries a generic sample work-order table.
 
-## Portfolio example architecture
+## Optional synchronization
 
-```mermaid
-flowchart LR
-    A[examples/tkinter_demo.py] --> B[ttk notebook, form, Treeview]
-    A --> C[examples/form_validation.py]
-    D[examples/sqlite_demo.py] --> E[Python sqlite3]
-    F[tests] --> C
-```
-
-The portfolio examples do not import the original source project and use
-fictional records. They require only the Python standard library.
-
-## Sync implementation status
-
-The inspected server listens on TCP and supports ping/hash/push/pull actions.
-The transport has no authentication or TLS. The push handler logs the request
-and returns a success response without merging data. The pull handler returns
-hash/timestamp metadata; it does not return database bytes. The client
-therefore does not receive a database replacement in its pull path. Treat
-sync as an incomplete prototype, not functional synchronization.
+An optional LAN sync prototype is present in the full application. It is experimental and incomplete. Its current transport does not provide authentication or encryption, and the data transfer handlers do not implement complete synchronization. Do not expose this feature to untrusted networks or rely on it for production data sharing.
 

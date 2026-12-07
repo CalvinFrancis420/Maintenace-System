@@ -1,19 +1,30 @@
-# Features demonstrated
+# Features
 
-The following features are present in this portfolio repository and can be
-run independently:
+## Maintenance planning
 
-- A Tkinter window composed from frames and a notebook.
-- A form with reusable required-text and ISO date-range validation.
-- User feedback through standard Tkinter message boxes.
-- A Treeview showing synthetic equipment records.
-- A generic SQLite example that creates a table, inserts parameterized rows,
-  and queries them in order.
-- Standard-library unit tests for the validation helpers.
+Use the calendar to select dates, choose an inspection category, associate work with a site, and review scheduled maintenance.
 
-The source application inspected for this portfolio also contains client and
-site records, maintenance calendar entries, job cards, CSV exports, settings,
-and optional LAN sync. That is source-audit context only; this repository does
-not include its code. Sync is incomplete in the inspected implementation and
-is not claimed as a working product feature.
+## Clients and sites
+
+Keep client and site information organized, including site details used by maintenance and job-card workflows.
+
+## Job cards
+
+Create work records and track status, dates, assigned personnel, reported issues, work performed, and resolution information.
+
+## CSV exports
+
+Export maintenance and job-card records for spreadsheet review and reporting.
+
+## Local storage
+
+The desktop application uses SQLite for local application data. Keep regular backups of important records.
+
+## Developer examples
+
+The `examples/` folder demonstrates Tkinter forms, validation, tables, and basic SQLite operations using synthetic data.
+
+## Network sync
+
+The optional LAN synchronization code is experimental and incomplete. It does not currently provide a complete or secure multi-user synchronization service, so it is not recommended for production use.
 

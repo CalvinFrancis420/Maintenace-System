@@ -1,29 +1,17 @@
-# Overview
+# Project overview
 
-## Purpose
+The Maintenance Management System is a Windows desktop application for organizing client sites, planning maintenance, and tracking service job cards. It is built with Python and Tkinter, stores data in SQLite, and supports CSV exports for reporting.
 
-This repository is a portfolio presentation of Python desktop engineering. It
-contains small, independently authored Tkinter and SQLite examples, a brief
-architecture assessment of the source project, and documentation of the
-public/private boundary.
+This project brings together a runnable desktop application, practical user guidance, and focused examples of Python desktop development. The public examples are independently runnable and use fictional data.
 
-## Audience
+## Who it is for
 
-- Employers and technical recruiters reviewing Python desktop work.
-- Developers interested in Tkinter component patterns.
-- Prospective collaborators or customers evaluating desktop workflow
-  automation experience.
+- Maintenance coordinators who plan recurring work.
+- Technicians and service teams who record and follow up jobs.
+- Developers interested in desktop workflow applications.
+- Organizations exploring custom maintenance software and automation.
 
-## Relationship to the commercial product
+## How to use this repository
 
-The private Maintenance System product is the originating application. This
-portfolio is an independent demonstration repository and is not required to
-build or run that product. It intentionally omits the original implementation,
-database schema, network sync code, deployment configuration, and executable.
-
-## Limitations
-
-The examples use synthetic data and are not a complete maintenance product.
-They have no account system, production data handling, network sync, installer,
-or commercial service guarantees. See [limitations](limitations.md).
+Use the Windows installer when it is provided by the project owner. Developers can run the standalone examples under `examples/` without installing the complete application. The examples are demonstrations and do not connect to a production database or network service.
 
