@@ -4,7 +4,7 @@
 
 The Maintenance Management System is a Python desktop application for organizing clients, sites, planned maintenance, and service work. This repository is the project's public home for product information, user guidance, and selected standalone Python/Tkinter examples.
 
-> **Windows installer:** The download will be added here when the next Windows build is ready to share. No installer is included in this repository yet.
+> **Windows installer:** An .exe file has been attached in this repository root directory for download and install.
 
 ## ✨ What the application helps you do
 
@@ -32,7 +32,7 @@ Add screenshots after uploading them to GitHub. Use synthetic or redacted record
 
 ### Windows application
 
-When the installer is available, download `MaintenanceSystemInstaller.exe` from the project page, run it, and follow the setup prompts. The application is designed for Windows desktop use; check the release notes for requirements for each build.
+Download `MaintenanceSystemInstaller.exe` from the project page, run it, and follow the setup prompts. The application is designed for Windows desktop use; check the release notes for requirements for each build.
 
 ### Developer examples
 
